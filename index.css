@@ -1,0 +1,244 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+body {
+    
+    line-height: 1.6;
+
+    margin-top: 80px; /* To prevent content from being hidden behind the fixed header */
+}
+
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+h1, h2 {
+    font-weight: normal;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-left: 5px solid #333;
+}
+
+/* Action page*/
+
+.action-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 200px;
+}
+
+.action-section a {
+    font-weight: bold;
+    background-color: #1F3C88;
+    color: #F7B633;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 2px;
+    width: fit-content;
+}
+
+
+.action-section img {
+    max-width: 100%;
+    height: 500px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    object-fit: contain;
+}
+
+.action-section p {
+    text-align: justify;
+}
+
+.click-header {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #F7B633;
+}
+
+.movie-header-1 {
+    margin-top: 60px;
+}
+
+.hero-section img {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.navigation-menu a {
+    color: #BCCCDC;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+
+}
+
+.navigation-menu a:hover {
+    text-decoration: underline;
+    
+}
+
+.home-header {
+    margin-bottom: 5px;
+}
+
+.genres-section h2 {
+    background-color: #333;
+    color: #F7B633;       
+    
+}
+
+.genres-section h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+.genres-section ul li {
+    border-left: 5px solid #333;
+    background: #DAEAF1;
+    
+}
+
+.genres-section ul li a {
+    text-decoration: none;
+    color: #1F3C88;
+    font-weight: bold;
+}
+
+.genres-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.top-5-container {
+    background: #333;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.top-5-container h2 {
+    margin-bottom: 5px;
+    background: #333;
+    color: #F7B633;
+
+}
+
+.movie-lists {
+    margin-bottom: 1rem;
+}
+
+.movie-lists a {
+    font-weight: bold;
+    background-color: #1F3C88;
+    color: #F7B633;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 2px;
+    width: fit-content;
+}
+
+.movie-lists a:hover {
+    text-decoration: underline;
+}
+
+.movie-image {
+    max-width: 100%;
+    width: 100%;
+    height: 500px;
+    
+    border-radius: 5px;
+    object-fit: contain;
+    margin-bottom: 3rem;
+    margin-top: 1rem;
+}
+
+.series-list {
+    margin-bottom: 2rem;
+}
+
+.series-list h2 {
+    font-weight: bold;
+    background-color: #1F3C88;
+    color: #F7B633;
+    
+    padding: 5px;
+    border-radius: 2px;
+    width: fit-content;
+    margin-bottom: 0.5rem;
+}
+
+.series-list p {
+    margin-bottom: 0.1rem;
+}
+
+.series-list img {
+    max-width: 100%;
+    height: 500px;
+    
+    border-radius: 5px;
+    object-fit: contain;
+    margin-top: 1rem;
+}
+
+.headings-padding {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 10px;
+}
+
+.section-margins {
+    margin-bottom: 4rem;
+}
+
+.bonus-franchise-padding h2 {
+    padding: 10px;
+}
+
+.trending-heading-margin {
+    margin-bottom: 0.5rem;
+}
+
+.trending-heading-margin p {
+    margin-bottom: 1rem;
+    margin-top: 0.5rem;
+}
+
+.upcoming-heading-margin {
+    margin-top: 1rem;
+}
+
+.main-padding {
+    padding-left: 5rem;
+    padding-right: 5rem;
+}
+
