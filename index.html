@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tillen's Movie Ranking Website</title>
-    <link rel="icon" type="image/png" href="./movie-ranking-favicon.png" />
+    <link rel="icon" type="image/png" href="./assets/Images/movie-ranking-favicon.png" />
     <link rel="stylesheet" href="./index.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- Tailwind CSS CDN -->
@@ -33,7 +33,7 @@
   </head>
   <body class="font-[Jost]">
     <header>
-      <h1 class="text-4xl font-bold text-center home-header text-[#F7B633]">Ranking The Best Movies Of The Decade</h1>
+      <h1 class="text-4xl font-bold text-center home-header text-[#F7B633]">Tillen's Movie Ranking Website</h1>
       <!-- Navigation Bar -->
       <nav>
         <ul class="navigation-menu flex align-center justify-center gap-10">
@@ -51,7 +51,13 @@
     <main>
       <!-- Hero Section -->
       <section class="hero-section">      
-        <img src="./hero-image2.webp" alt="Movie Ranking Hero Image" />
+        <img src="./assets/Images/hero-image2.webp" alt="Movie Ranking Hero Image" />
+      </section>
+
+      <!--Page title and title description-->
+      <section class="page-title-section">
+        <h2 class="text-3xl font-bold text-[#F7B633] text-center">Welcome to Tillen's Movie Ranking Website — Ranking The Best Movies Of The Decade</h2>
+        <p class="text-center">Discover and explore the best movies across various genres, watch trailers, and find your next favorite film!</p>
       </section>
 
       <!-- Movie Genres Section -->
@@ -66,133 +72,213 @@
         </ul>
       </section>
 
-      <section id="top5" class="genres-section main-padding">
+      <!-- Top 5 Movies Section -->
+      <section class="genres-section main-padding">
         <div class="top-5-container">
           <h2 class="text-2xl font-bold text-[#F7B633] headings-padding">My Top 5 Movies <span class="text-[#BCCCDC] text-l">— I can't count the number of times I've rewatched these films! </span>— Click on the highlighted titles to watch the trailer</h2>
           
+        </div>
+      </section>    
+
+      <!--Section 1-->
+      <section id="top5">
+        <!--Main Top 5 container-->
+        <div class="flex gap-5 top5-container-padding">
+          <!--movie card container-->
+          <div class="card-padding flex-1 card bg-base-100 w-150 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title text-lg font-bold text-[black]">Fast and Furious Franchise</h2>
+              <p class="text-justify">The Fast & Furious franchise is a turbo-charged saga that began with underground street racing and evolved into globe-trotting heist and spy thrillers. Led by Dominic Toretto (Vin Diesel), the crew—once outlaws—become unlikely heroes, saving the world with fast cars, fierce loyalty, and gravity-defying stunts. From LA drag races to space missions (yes, really), the series is fueled by themes of family, redemption, and adrenaline.
+              </p>
+              <!-- Links to trailers -->
+              <div class="card-links flex gap-3">
+                <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank">▶️  Fast X: 2</a>
+                <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank">▶️  Fast X</a>
+                <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank">▶️  Fast 9</a>
+                <a href="https://www.youtube.com/watch?v=nbp3Ra3Yp74" target="_blank"
+                >▶️  The Fate Of The Furious</a
+                >
+                <a href="https://www.youtube.com/watch?v=-tnxzJ0SSOw" target="_blank">▶️  Furious 7</a>
+              
+                <a href="https://www.youtube.com/watch?v=e5wUilOeOmg" target="_blank">▶️  Fast Five</a>
+                
+                
+              </div>
+              <div class="card-links flex gap-3">
+                <a href="https://www.youtube.com/watch?v=1s9Yln0YwCw" target="_blank">▶️  Fast and Furious</a>
+                <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank">▶️  Tokyo Drift</a>
+                <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank"
+                  >▶️  2 Fast 2 Furious</a
+                >
+                <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank"
+                  >▶️  The Fast and The Furious</a
+                >
+              </div>
+              <figure>
+              <img class="movie-image" src="./assets/Images/Fast-and-Furious.avif" alt="Fast and Furious Franchise" />
+              </figure>
+            </div>
+          </div>
+         
           
-        </div>
 
-        <h1 class="top-5-headings">Avengers</h1>
-        <div class="movie-lists flex gap-2">
-          <a href="https://www.youtube.com/watch?v=hA6hldpSTF8" target="_blank"
-            >Avengers: Endgame</a
-          >
-          <a href="https://www.youtube.com/watch?v=6ZfuNTqbHE8" target="_blank"
-            >Avengers: Infinity War</a
-          >
-          <a href="https://www.youtube.com/watch?v=tmeOjFno6Do" target="_blank"
-            >Avengers: Age Of Ultron</a
-          >
-          <a href="https://www.youtube.com/watch?v=eOrNdBpGMv8" target="_blank"
-            >Avengers</a
-          >
+          <!--movie card container-->
+          <div class="card-padding flex-1 bg-base-100 w-150 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title text-lg font-bold text-[black]">Spider-Man</h2>
+              <p class="text-justify">Peter Parker becomes Spider-Man after a spider bite gives him superpowers. 
+                He juggles life as a student and a hero, facing villains like Green Goblin and Doctor Octopus. Across different versions—played by Tobey Maguire, Andrew Garfield, and Tom Holland—the story explores themes of responsibility, identity, and sacrifice. Recent films dive into multiverse adventures, connecting all three portrayals in one epic crossover.
+              </p>
+              <!-- Links to trailers -->
+              <div class="card-links flex gap-3">
+                <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank"
+                >▶️  Spider-Man: No Way Home</a
+                >
+                <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank"
+                  >▶️  Spider-Man: Far From Home</a
+                >
+                <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank" 
+                  >▶️  Spider-Man: Homecoming</a
+                >
+                            
+              </div>
+              <div class="card-links flex gap-3">
+               <a href="https://www.youtube.com/watch?v=nbp3Ra3Yp74" target="_blank"
+                >▶️   The Amazing Spider-Man 2</a
+                >
+                <a href="https://www.youtube.com/watch?v=-tnxzJ0SSOw" target="_blank"
+                >▶️  The Amazing Spider-Man</a
+                >
+                <a href="https://www.youtube.com/watch?v=e5wUilOeOmg" target="_blank"
+                >▶️  Spider-Man 3</a
+                >
+                <a href="https://www.youtube.com/watch?v=1s9Yln0YwCw" target="_blank"
+                >▶️ Spider-Man 2</a
+                >
+                
+              </div>
+              <div class="card-links flex gap-3">
+                <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank"
+                >▶️ Spider-Man</a
+                >
+              </div>
+            
+            </div>
+         
+            <figure>
+              <img class="movie-image" src="./assets/Images/spiderman2.webp" alt="Spider-Man" />
+            </figure>
+          </div>
 
         </div>
-        <div>
-          <img class="movie-image" src="./avengers3.webp" alt="Avengers" />
-        </div>
+      </section>
 
-        <h1>Spider-Man</h1>
-        <div class="movie-lists flex gap-2">
+      <!--Section 2-->
+      <section>
+        <!--Main Top 5 container-->
+        <div class="flex gap-5 top5-container-padding">
+          <!--movie card container-->
+          <div class="card-padding flex-1 card bg-base-100 w-150 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title text-lg font-bold text-[black]">Avengers</h2>
+              <p class="text-justify">The Avengers films follow a group of superheroes who join forces to protect Earth from powerful threats.
+               Across four movies, they battle alien invasions, a rogue artificial intelligence, and the cosmic villain Thanos,
+                who seeks to wipe out half of all life. The saga builds from their initial team-up to a dramatic, time-traveling 
+                mission to undo catastrophic loss, blending action, emotion, and epic scale to reshape the Marvel Cinematic Universe.
+              </p>
+              <!-- Links to trailers -->
+              <div class="card-links flex gap-3">
+                <a href="https://www.youtube.com/watch?v=hA6hldpSTF8" target="_blank"
+                >▶️  Avengers: Endgame</a
+                >
+                <a href="https://www.youtube.com/watch?v=6ZfuNTqbHE8" target="_blank"
+                  >▶️  Avengers: Infinity War</a
+                >
+                <a href="https://www.youtube.com/watch?v=tmeOjFno6Do" target="_blank"
+                  >▶️  Avengers: Age Of Ultron</a
+                >
+                <a href="https://www.youtube.com/watch?v=hA6hldpSTF8" target="_blank"
+                  >▶️  Avengers: Endgame</a
+                > 
+               
+              </div>
+              <div class="card-links flex gap-3">
+                 <a href="https://www.youtube.com/watch?v=eOrNdBpGMv8" target="_blank"
+                  >▶️  Avengers</a
+                > 
+              </div>
+              
+              <figure>
+              <img class="movie-image" src="./assets/Images/avengers3.webp" alt="Avengers" />
+              </figure>
+            </div>
+          </div>
+         
           
-          <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank"
-            >Spider-Man: No Way Home</a
-          >
-          <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank"
-            >Spider-Man: Far From Home</a
-          >
-          <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank" 
-            >Spider-Man: Homecoming</a
-          >
-          <a href="https://www.youtube.com/watch?v=nbp3Ra3Yp74" target="_blank"
-            >The Amazing Spider-Man 2</a
-          >
-          <a href="https://www.youtube.com/watch?v=-tnxzJ0SSOw" target="_blank" 
-            >The Amazing Spider-Man</a
-          >
-          <a href="https://www.youtube.com/watch?v=e5wUilOeOmg" target="_blank"
-            >Spider-Man 3</a
-          >
-          <a href="https://www.youtube.com/watch?v=1s9Yln0YwCw" target="_blank"
-            >Spider-Man 2</a
-          >
-          <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank"
-            >Spider-Man</a
-          >
+
+          <!--movie card container-->
+          <div class="card-padding flex-1 bg-base-100 w-150 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title text-lg font-bold text-[black]">John Wick</h2>
+              <p class="text-justify">John Wick is a retired assassin mourning the death of his wife. When gangsters kill his dog—a final gift from her—and steal his car, he returns to the criminal underworld for revenge. Known as the feared “Baba Yaga,” Wick unleashes brutal, choreographed violence across a secret society of assassins. The franchise, starring Keanu Reeves, is famous for its sleek action, emotional depth, and expanding mythology of hitmen, codes, and continental hotels.</p>
+              <!-- Links to trailers -->
+              <div class="card-links flex gap-3">
+                <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank">▶️ John Wick</a
+                >
+                <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank"
+                  >▶️  John Wick: Chapter 2</a
+                >
+                <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank"
+                  >▶️  John Wick: Chapter 3</a
+                >
+                <a href="https://www.youtube.com/watch?v=nbp3Ra3Yp74" target="_blank"
+                  >▶️  John Wick: Chapter 4</a
+                >
+                            
+              </div>
+              
+                          
+            </div>
+         
+            <figure>
+              <img class="movie-image" src="./assets/Images/john-wick.jpeg" alt="John Wick" />
+            </figure>
+          </div>
 
         </div>
-        <div>
-          <img class="movie-image" src="./spiderman2.webp" alt="Spider-Man" />
-        </div>
+      </section>
 
-        <h1>John Wick</h1>
-        <div>
-          <div class="movie-lists flex gap-2">
-            <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank">John Wick</a
-            >
-            <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank"
-              >John Wick: Chapter 2</a
-            >
-            <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank"
-              >John Wick: Chapter 3</a
-            >
-            <a href="https://www.youtube.com/watch?v=nbp3Ra3Yp74" target="_blank"
-              >John Wick: Chapter 4</a
-            >
-
-          
-        </div>
-        <div>
-          <img class="movie-image" src="./john-wick.jpeg" alt="John Wick" />
-        </div>
-
-        <h1>Has Fallen Franchise</h1>
-        <div class="movie-lists flex gap-2">
-          <a href="https://www.youtube.com/watch?v=l4AQchYSxwc" target="_blank"
-            >Angel Has Fallen</a
+      <section class="last-top5-section flex justify-center">
+        
+        <!--movie card container-->
+        <div class="card-padding bg-base-100 w-250 shadow-sm">
+          <div class="card-body">
+            <h2 class="card-title text-lg font-bold text-[black]">Has Fallen Franchise</h2>
+            <p class="text-justify">The Has Fallen franchise follows Secret Service agent Mike Banning, played by Gerard Butler, as he battles terrorist threats targeting global leaders and institutions. In Olympus Has Fallen, he defends the White House from a North Korean assault. London Has Fallen escalates the action with coordinated attacks during a world leaders’ summit. In Angel Has Fallen, Banning is framed for an assassination attempt and must clear his name while uncovering a deeper conspiracy.
+            </p>
+             <!-- Links to trailers -->
+            <div class="card-links flex justify-center gap-25">
+              <a href="https://www.youtube.com/watch?v=l4AQchYSxwc" target="_blank"
+            >▶️  Angel Has Fallen</a
           >
           <a href="https://www.youtube.com/watch?v=q9y3z-lx-ZE" target="_blank"
-            >London Has Fallen</a
+            >▶️  London Has Fallen</a
           >
           <a href="https://www.youtube.com/watch?v=oXKVu8397hI" target="_blank"
-            >Olympus Has Fallen</a
+            >▶️  Olympus Has Fallen</a
           >
           <a href="https://www.youtube.com/watch?v=WfaTlmYvTA8" target="_blank"
-            >White House Down</a
+            >▶️  White House Down</a
           >
+           
+            </div>
+          </div>
+         
+          <figure>
+            <img class="movie-image" src="./assets/Images/has-fallen-2.webp" alt="Has Fallen Franchise" />
+          </figure>
+        </div>
 
-          
-        </div>
-        <div>
-          <img class="movie-image" src="./has-fallen-2.webp" alt="Has Fallen Franchise" />
-        </div>
-
-        <h1>Fast and Furious Franchise</h1>
-        <div>
-          <div class="movie-lists flex gap-2">
-            <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank">Fast X: 2</a>
-            <a href="https://www.youtube.com/watch?v=Nt9L1jCKGnE" target="_blank">Fast X</a>
-            <a href="https://www.youtube.com/watch?v=rk-dF1lIbIg" target="_blank">Fast 9</a>
-          <a href="https://www.youtube.com/watch?v=nbp3Ra3Yp74" target="_blank"
-            >The Fate Of The Furious</a
-          >
-          <a href="https://www.youtube.com/watch?v=-tnxzJ0SSOw" target="_blank">Furious 7</a>
-          <a href="https://www.youtube.com/watch?v=e5wUilOeOmg" target="_blank">Fast Five</a>
-          <a href="https://www.youtube.com/watch?v=1s9Yln0YwCw" target="_blank">Fast and Furious</a>
-          <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank">Tokyo Drift</a>
-          <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank"
-            >2 Fast 2 Furious</a
-          >
-          <a href="https://www.youtube.com/watch?v=t06RUxPbp_c" target="_blank"
-            >The Fast and The Furious</a
-          >
-
-          
-        </div>
-        <div>
-          <img class="movie-image" src="./Fast-and-Furious.avif" alt="Fast and Furious Franchise" />
-        </div>
       </section>
 
       <!-- Trending Movies Section -->
@@ -214,7 +300,7 @@
             Krypto, be able to help him before it's too late?
           </p>
 
-         <img class="movie-image" src="./superman.avif" alt="Superman" /> 
+         <img class="movie-image" src="./assets/Images/superman.avif" alt="Superman" /> 
         </div>
         
 
@@ -228,7 +314,7 @@
             and Silver Surfer.
           </p>
 
-         <img class="movie-image" src="./fantastic four.webp" alt="Fantastic Four: First Steps" /> 
+         <img class="movie-image" src="./assets/Images/fantastic four.webp" alt="Fantastic Four: First Steps" /> 
         </div>
         
 
@@ -243,7 +329,7 @@
             the entire world seeing red.
           </p>
 
-          <img class="movie-image" src="./captain america.jpg" alt="Captain America: Brave New World" />
+          <img class="movie-image" src="./assets/Images/captain america.jpg" alt="Captain America: Brave New World" />
           
         </div>
         
@@ -260,7 +346,7 @@
             threatens the entire free world.
           </p>
 
-          <img class="movie-image" src="./heads-of-state.jpg" alt="Heads Of State" />
+          <img class="movie-image" src="./assets/Images/heads-of-state.jpg" alt="Heads Of State" />
         </div>
 
         <div class="movie-lists trending-heading-margin">
@@ -276,7 +362,7 @@
             redemption is not something you can travel alone.
           </p>
 
-          <img class="movie-image" src="./f1-movie.webp" alt="F1: The Movie" />
+          <img class="movie-image" src="./assets/Images/f1-movie.webp" alt="F1: The Movie" />
         </div>
       </section>
 
@@ -296,7 +382,7 @@
           </p>
           <p><span class="font-semibold">Release Date:</span> December 19, 2025</p>
 
-          <img class="movie-image" src="./avatar.webp" alt="Avatar: Fire and Ash" />
+          <img class="movie-image" src="./assets/Images/avatar.webp" alt="Avatar: Fire and Ash" />
         </div>
 
         <div class="movie-lists">
@@ -311,7 +397,7 @@
 
           <img
             class="movie-image"
-            src="./Now-you-see-me.avif"
+            src="./assets/Images/Now-you-see-me.avif"
             alt="Now You See Me: Now You Don't"
           />
         </div>
@@ -326,7 +412,7 @@
           </p>
           <p><span class="font-semibold">Release Date:</span> November 26, 2025</p>
 
-          <img class="movie-image" src="./zootopia.webp" alt="Zootopia 2" />
+          <img class="movie-image" src="./assets/Images/zootopia.webp" alt="Zootopia 2" />
         </div>
 
         <div class="movie-lists">
@@ -340,7 +426,7 @@
 
           <img
             class="movie-image"
-            src="./mortal-kombat-2021-featured-social.avif"
+            src="./assets/Images/mortal-kombat-2021-featured-social.avif"
             alt="Mortal Kombat 2"
           />
         </div>
@@ -356,7 +442,7 @@
 
           <img
             class="movie-image"
-            src="./TRON-ARES_TRAILER_DISNEY_JARED-LETO_OCTOBER-10_.jpg"
+            src="./assets/Images/TRON-ARES_TRAILER_DISNEY_JARED-LETO_OCTOBER-10_.jpg"
             alt="Tron: Ares"
           />
         </div>
@@ -522,7 +608,7 @@
         <p><span class="font-semibold">No. of episodes</span>: 24</p>
         <p><span class="font-semibold">No. of seasons</span>: 3</p>
         <P><span class="font-semibold">Genre</span>: Action | Thriller | Adventure | Crime | Detective | Drama</P>
-        <img class="movie-image" src="./reacher.jpg" alt="Reacher" />
+        <img class="movie-image" src="./assets/Images/reacher.jpg" alt="Reacher" />
        </div>
         
 
@@ -542,7 +628,7 @@
         <p><span class="font-semibold">No. of episodes</span>: 30</p>
         <p><span class="font-semibold">No. of seasons</span>: 4</p>
         <P><span class="font-semibold">Genre</span>: Action | Thriller | Adventure | Spy | Mystery | Tragedy</P>
-        <img class="movie-image" src="./jack-ryan.jpg" alt="Jack Ryan" />
+        <img class="movie-image" src="./assets/Images/jack-ryan.jpg" alt="Jack Ryan" />
         </div>
 
         <div class="series-list">
@@ -553,7 +639,7 @@
         <p><span class="font-semibold">No. of episodes</span>: 73</p>
         <p><span class="font-semibold">No. of seasons</span>: 8</p>
         <P><span class="font-semibold">Genre</span>: Action | Adventure | Fantasy | Serial drama | Tragedy</P>
-        <img class="movie-image" src="./GOT.jpg" alt="Game of Thrones" />
+        <img class="movie-image" src="./assets/Images/GOT.jpg" alt="Game of Thrones" />
         </div>
 
         <div class="series-list">
@@ -564,7 +650,7 @@
         <p><span class="font-semibold">No. of episodes</span>: 119</p>
         <p><span class="font-semibold">No. of seasons</span>: 7</p>
         <P><span class="font-semibold">Genre</span>: Drama | Sports | Teen | Romance | Biographical</P>
-        <img class="movie-image" src="./all-american.jpg" alt="All American">
+        <img class="movie-image" src="./assets/Images/all-american.jpg" alt="All American">
         </div>
 
         <div class="series-list">
@@ -576,7 +662,7 @@
           <p><span class="font-semibold">No. of seasons</span>: 5</p>
           <P><span class="font-semibold">Genre</span>: Vampire | Supernatural | Adventure | Thriller | Fantasy | Mystery</P>
           <p><span class="font-semibold">Spin-offs</span>: The Vampire Diaries, Legacies</p>
-          <img class="movie-image" src="./the-originals.jpg" alt="The Originals">
+          <img class="movie-image" src="./assets/Images/the-originals.jpg" alt="The Originals">
         </div>
 
       </section>
